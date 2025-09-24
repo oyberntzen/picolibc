@@ -201,11 +201,12 @@ if cc.has_argument('-fno-builtin-free')
   c_args_malloc += ['-fno-builtin-free']
 endif
 
-if newlib_nano_malloc
-  srcs_stdlib_malloc = nano_malloc_srcs_stdlib
-else
-  srcs_stdlib_malloc = std_malloc_srcs_stdlib
-endif
+srcs_stdlib_malloc = []
+#if newlib_nano_malloc
+#  srcs_stdlib_malloc = nano_malloc_srcs_stdlib
+#else
+#  srcs_stdlib_malloc = std_malloc_srcs_stdlib
+#endif
 
 if picoexit
   srcs_stdlib += pico_exit_srcs_stdlib

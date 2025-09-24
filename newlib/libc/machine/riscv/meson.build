@@ -34,11 +34,11 @@
 #
 srcs_machine = [
   'ieeefp.c',
-  'memcpy-asm.S',
-  'memcpy.c',
+  #'memcpy-asm.S',
+  #'memcpy.c',
   'memmove.S',
   'memmove-stub.c',
-  'memset.S',
+  #'memset.S',
   'setjmp.S',
   'stpcpy.c',
   'strcmp.S',

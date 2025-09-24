@@ -33,7 +33,7 @@
 # OF THE POSSIBILITY OF SUCH DAMAGE.
 #
 
-libdirs = ['math', 'common', 'fenv', 'ld']
+libdirs = ['common', 'fenv', 'ld']
 
 if have_complex
   libdirs = libdirs + ['complex']

@@ -33,12 +33,12 @@
 # OF THE POSSIBILITY OF SUCH DAMAGE.
 #
 srcs_libm_machine = [
-  's_copysign.c',
-  's_fabs.c',
+  #'s_copysign.c',
+  #'s_fabs.c',
   's_finite.c',
-  's_fma.c',
-  's_fmax.c',
-  's_fmin.c',
+  #'s_fma.c',
+  #'s_fmax.c',
+  #'s_fmin.c',
   's_fpclassify.c',
   's_isinf.c',
   's_isnan.c',
@@ -46,13 +46,13 @@ srcs_libm_machine = [
   's_llround.c',
   's_lrint.c',
   's_lround.c',
-  's_sqrt.c',
-  'sf_copysign.c',
-  'sf_fabs.c',
+  #'s_sqrt.c',
+  #'sf_copysign.c',
+  #'sf_fabs.c',
   'sf_finite.c',
-  'sf_fma.c',
-  'sf_fmax.c',
-  'sf_fmin.c',
+  #'sf_fma.c',
+  #'sf_fmax.c',
+  #'sf_fmin.c',
   'sf_fpclassify.c',
   'sf_isinf.c',
   'sf_isnan.c',
@@ -60,7 +60,7 @@ srcs_libm_machine = [
   'sf_llround.c',
   'sf_lrint.c',
   'sf_lround.c',
-  'sf_sqrt.c',
+  #'sf_sqrt.c',
 ]
 
 src_libm_machine = files(srcs_libm_machine)
