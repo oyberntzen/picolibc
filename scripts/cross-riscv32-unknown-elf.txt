@@ -3,8 +3,8 @@
 # so we have to add -nostdlib to the compiler configuration itself or
 # early compiler tests will fail. This can be removed when picolibc
 # requires at least version 0.54.2 of meson.
-c = ['riscv32-unknown-elf-gcc', '-nostdlib']
-cpp = ['riscv32-unknown-elf-g++', '-nostdlib']
+c = ['riscv32-unknown-elf-gcc', '-nostdlib', '-march=rv32im_zicsr', '-mabi=ilp32']
+cpp = ['riscv32-unknown-elf-g++', '-nostdlib', '-march=rv32im_zicsr', '-mabi=ilp32']
 ar = 'riscv32-unknown-elf-ar'
 as = 'riscv32-unknown-elf-as'
 strip = 'riscv32-unknown-elf-strip'
